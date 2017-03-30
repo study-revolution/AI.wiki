@@ -1,0 +1,2 @@
+© 2017 by Study Revolution Group,                                                                           Kingston, London
+United Kingdom                                                                               https://www.studyrevolution.org
